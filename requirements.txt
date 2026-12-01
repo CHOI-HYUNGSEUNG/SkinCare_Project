@@ -1,9 +1,8 @@
-
 streamlit==1.67.0
 
 # YOLO
 ultralytics==8.4.215
-opencv-python-headless==4.10.0.84
+opencv-python-headless==4.11.0.86
 
 # Numerical computing
 numpy==1.26.4
@@ -14,8 +13,8 @@ Pillow==11.3.0
 matplotlib==3.10.7
 
 # Deep learning
-# torch와 torchvision은 우선 제거하고
-# ultralytics의 의존성 설치에 맡김
+torch==2.10.0
+torchvision==0.25.0
 
 # Other
 openpyxl==3.1.5
